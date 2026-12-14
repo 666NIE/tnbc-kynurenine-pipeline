@@ -1,0 +1,2 @@
+"model","k","total_n","pooled_OR","OR_lo","OR_hi","p","tau2","I2_percent","Q","Q_p","interpretation"
+"random-effects REML",3,300,1.09161277007793,0.64642266633798,1.84340448107707,0.742991298738088,0,0,1.09234276129519,0.579162965550803,"exploratory chemotherapy association; not immunotherapy specificity"

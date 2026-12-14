@@ -1,0 +1,4 @@
+Profile definition: CD8A_CD8B_IDO1_z_within_TNBC_v1
+METABRIC base model: age + NPI + CD8_score; IDO1 and Kyn score were added separately.
+GSE21653 base model: CD8_score; IDO1 was added as a continuous z score.
+C-index intervals are apparent, nonparametric percentile-bootstrap intervals; no clinical utility is implied.

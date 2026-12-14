@@ -1,0 +1,13 @@
+"test","value"
+"tnbc_n",178
+"trap_n",58
+"trap_pct",32.5842696629214
+"pCR_n",170
+"pCR_profile_n",55
+"pCR_fisher",1
+"DRFS_n",178
+"DRFS_events",64
+"DRFS_logrank",0.579533847891911
+"DRFS_HR",0.859336561920761
+"DRFS_HR_lo",0.502399587828395
+"DRFS_HR_hi",1.46986451530695

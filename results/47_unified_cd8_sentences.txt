@@ -1,0 +1,3 @@
+Locked definition: CD8A_CD8B_IDO1_z_within_TNBC_v1; z < 0 denotes below the within-TNBC mean.
+The profile was present in 37/123 TCGA TNBC tumors (30.1%) and captured 25/28 C1 tumors (sensitivity 89.3%, specificity 87.4%, PPV 67.6%, AUC 0.967; Fisher p = 5e-14).
+Within profile-positive tumors (n = 37), downstream-node expression correlated with Kyn scores (Spearman rho = -0.609, p = 6.32e-05); C1 proportions in downstream-low versus downstream-high groups were 88.9% versus 47.4% (Fisher p = 0.0128), and the TIDE comparison gave Wilcoxon p = 0.118.

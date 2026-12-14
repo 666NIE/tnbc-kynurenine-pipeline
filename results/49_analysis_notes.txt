@@ -1,0 +1,5 @@
+Definition: CD8A_CD8B_IDO1_z_within_TNBC_v1
+Only GSE25066, GSE20194 and GSE20271 were pooled.
+OR > 1 indicates higher pCR odds in the CD8-low/IDO1-low profile.
+The 0.5 continuity correction was applied only to cohorts with a zero cell and only for log-OR estimation.
+This exploratory analysis does not establish immunotherapy specificity or clinical predictive utility.
